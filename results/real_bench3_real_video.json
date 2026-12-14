@@ -1,0 +1,425 @@
+{
+  "benchmark": "real_bench3_real_video",
+  "dataset": "UCF101_subset (sayakpaul/ucf101-subset, real RGB 64x64 stride-2 24-frame clips)",
+  "device": "NVIDIA GB10",
+  "steps": 1400,
+  "batch_size": 16,
+  "train_clips": 747,
+  "train_videos": 300,
+  "eval_clips": 105,
+  "eval_videos": 105,
+  "viz_clips": [
+    {
+      "index": 25,
+      "class": "BasketballDunk",
+      "file": "v_BasketballDunk_g05_c03.avi"
+    },
+    {
+      "index": 72,
+      "class": "BaseballPitch",
+      "file": "v_BaseballPitch_g20_c04.avi"
+    },
+    {
+      "index": 13,
+      "class": "BalanceBeam",
+      "file": "v_BalanceBeam_g16_c01.avi"
+    },
+    {
+      "index": 43,
+      "class": "Archery",
+      "file": "v_Archery_g17_c02.avi"
+    }
+  ],
+  "runs": {
+    "omni_hwa": {
+      "name": "omni_hwa",
+      "params": 2397900,
+      "train_seconds": 324.87,
+      "peak_train_vram_mb": 3099.07,
+      "loss_history": [
+        {
+          "step": 1,
+          "loss": 0.48764
+        },
+        {
+          "step": 100,
+          "loss": 0.22156
+        },
+        {
+          "step": 200,
+          "loss": 0.17797
+        },
+        {
+          "step": 300,
+          "loss": 0.11461
+        },
+        {
+          "step": 400,
+          "loss": 0.17214
+        },
+        {
+          "step": 500,
+          "loss": 0.12785
+        },
+        {
+          "step": 600,
+          "loss": 0.13342
+        },
+        {
+          "step": 700,
+          "loss": 0.12295
+        },
+        {
+          "step": 800,
+          "loss": 0.09299
+        },
+        {
+          "step": 900,
+          "loss": 0.09215
+        },
+        {
+          "step": 1000,
+          "loss": 0.10527
+        },
+        {
+          "step": 1100,
+          "loss": 0.08844
+        },
+        {
+          "step": 1200,
+          "loss": 0.11909
+        },
+        {
+          "step": 1300,
+          "loss": 0.1453
+        },
+        {
+          "step": 1400,
+          "loss": 0.11172
+        }
+      ],
+      "eval": {
+        "clean_next_frame": {
+          "psnr": 23.709,
+          "ssim": 0.6953
+        },
+        "clean_6frame_ar_rollout": {
+          "psnr": 19.797,
+          "ssim": 0.5234,
+          "frame_plus6_psnr": 18.353
+        },
+        "inference_fps": {
+          "stream_bs1_fps": 209.3,
+          "batched_bs16_fps": 994.7
+        },
+        "blackout_4frame": {
+          "with_mem": {
+            "blackout_psnr": 20.392,
+            "blackout_ssim": 0.5469,
+            "recovery_imm_psnr": 23.402,
+            "recovery_imm_ssim": 0.6953,
+            "frames_12_23_post_bo_psnr": 22.556,
+            "frames_12_23_post_bo_ssim": 0.6484
+          },
+          "no_mem": {
+            "blackout_psnr": 20.415,
+            "blackout_ssim": 0.5508,
+            "recovery_imm_psnr": 23.437,
+            "recovery_imm_ssim": 0.6953,
+            "frames_12_23_post_bo_psnr": 22.597,
+            "frames_12_23_post_bo_ssim": 0.6484
+          }
+        },
+        "occlusion_50pct": {
+          "with_mem": {
+            "occluded_region_psnr": 19.313,
+            "full_frame_psnr": 20.754,
+            "full_frame_ssim": 0.5703
+          },
+          "no_mem": {
+            "occluded_region_psnr": 19.324,
+            "full_frame_psnr": 20.78,
+            "full_frame_ssim": 0.5703
+          }
+        },
+        "zero_backprop_online_adaptation": {
+          "clean_12_23_with_mem_psnr": 23.228,
+          "clean_12_23_no_mem_psnr": 23.309,
+          "clean_12_23_mem_gain_db": -0.081,
+          "clean_12_23_with_mem_ssim": 0.6758,
+          "clean_12_23_no_mem_ssim": 0.6797,
+          "clean_12_23_mem_gain_ssim": -0.0039,
+          "blackout_with_mem_psnr": 20.392,
+          "blackout_no_mem_psnr": 20.415,
+          "blackout_mem_gain_db": -0.023,
+          "post_bo_12_23_with_mem_psnr": 22.556,
+          "post_bo_12_23_no_mem_psnr": 22.597,
+          "post_bo_12_23_mem_gain_db": -0.041,
+          "occ_region_with_mem_psnr": 19.313,
+          "occ_region_no_mem_psnr": 19.324,
+          "occ_region_mem_gain_db": -0.011
+        }
+      }
+    },
+    "real_only_hwa": {
+      "name": "real_only_hwa",
+      "params": 2397900,
+      "train_seconds": 257.28,
+      "peak_train_vram_mb": 2492.73,
+      "loss_history": [
+        {
+          "step": 1,
+          "loss": 0.50976
+        },
+        {
+          "step": 100,
+          "loss": 0.21923
+        },
+        {
+          "step": 200,
+          "loss": 0.20276
+        },
+        {
+          "step": 300,
+          "loss": 0.10942
+        },
+        {
+          "step": 400,
+          "loss": 0.14309
+        },
+        {
+          "step": 500,
+          "loss": 0.12809
+        },
+        {
+          "step": 600,
+          "loss": 0.1236
+        },
+        {
+          "step": 700,
+          "loss": 0.11986
+        },
+        {
+          "step": 800,
+          "loss": 0.08939
+        },
+        {
+          "step": 900,
+          "loss": 0.09031
+        },
+        {
+          "step": 1000,
+          "loss": 0.10165
+        },
+        {
+          "step": 1100,
+          "loss": 0.08522
+        },
+        {
+          "step": 1200,
+          "loss": 0.11503
+        },
+        {
+          "step": 1300,
+          "loss": 0.1416
+        },
+        {
+          "step": 1400,
+          "loss": 0.10692
+        }
+      ],
+      "eval": {
+        "clean_next_frame": {
+          "psnr": 24.267,
+          "ssim": 0.7148
+        },
+        "clean_6frame_ar_rollout": {
+          "psnr": 19.882,
+          "ssim": 0.5234,
+          "frame_plus6_psnr": 18.228
+        },
+        "inference_fps": {
+          "stream_bs1_fps": 256.2,
+          "batched_bs16_fps": 1152.5
+        },
+        "blackout_4frame": {
+          "with_mem": {
+            "blackout_psnr": 20.097,
+            "blackout_ssim": 0.543,
+            "recovery_imm_psnr": 23.79,
+            "recovery_imm_ssim": 0.7031,
+            "frames_12_23_post_bo_psnr": 22.812,
+            "frames_12_23_post_bo_ssim": 0.6562
+          },
+          "no_mem": {
+            "blackout_psnr": 20.1,
+            "blackout_ssim": 0.543,
+            "recovery_imm_psnr": 23.747,
+            "recovery_imm_ssim": 0.7031,
+            "frames_12_23_post_bo_psnr": 22.755,
+            "frames_12_23_post_bo_ssim": 0.6562
+          }
+        },
+        "occlusion_50pct": {
+          "with_mem": {
+            "occluded_region_psnr": 19.076,
+            "full_frame_psnr": 20.7,
+            "full_frame_ssim": 0.5742
+          },
+          "no_mem": {
+            "occluded_region_psnr": 19.077,
+            "full_frame_psnr": 20.688,
+            "full_frame_ssim": 0.5742
+          }
+        },
+        "zero_backprop_online_adaptation": {
+          "clean_12_23_with_mem_psnr": 23.938,
+          "clean_12_23_no_mem_psnr": 23.866,
+          "clean_12_23_mem_gain_db": 0.072,
+          "clean_12_23_with_mem_ssim": 0.7031,
+          "clean_12_23_no_mem_ssim": 0.7031,
+          "clean_12_23_mem_gain_ssim": 0.0,
+          "blackout_with_mem_psnr": 20.097,
+          "blackout_no_mem_psnr": 20.1,
+          "blackout_mem_gain_db": -0.003,
+          "post_bo_12_23_with_mem_psnr": 22.812,
+          "post_bo_12_23_no_mem_psnr": 22.755,
+          "post_bo_12_23_mem_gain_db": 0.057,
+          "occ_region_with_mem_psnr": 19.076,
+          "occ_region_no_mem_psnr": 19.077,
+          "occ_region_mem_gain_db": -0.001
+        }
+      }
+    },
+    "transformer_st": {
+      "name": "transformer_st",
+      "params": 2421411,
+      "train_seconds": 63.03,
+      "peak_train_vram_mb": 1108.44,
+      "loss_history": [
+        {
+          "step": 1,
+          "loss": 0.5344
+        },
+        {
+          "step": 100,
+          "loss": 0.21423
+        },
+        {
+          "step": 200,
+          "loss": 0.12197
+        },
+        {
+          "step": 300,
+          "loss": 0.11051
+        },
+        {
+          "step": 400,
+          "loss": 0.12691
+        },
+        {
+          "step": 500,
+          "loss": 0.11241
+        },
+        {
+          "step": 600,
+          "loss": 0.11603
+        },
+        {
+          "step": 700,
+          "loss": 0.11721
+        },
+        {
+          "step": 800,
+          "loss": 0.08626
+        },
+        {
+          "step": 900,
+          "loss": 0.09483
+        },
+        {
+          "step": 1000,
+          "loss": 0.09061
+        },
+        {
+          "step": 1100,
+          "loss": 0.09121
+        },
+        {
+          "step": 1200,
+          "loss": 0.10891
+        },
+        {
+          "step": 1300,
+          "loss": 0.13517
+        },
+        {
+          "step": 1400,
+          "loss": 0.09504
+        }
+      ],
+      "eval": {
+        "clean_next_frame": {
+          "psnr": 22.784,
+          "ssim": 0.6602
+        },
+        "clean_6frame_ar_rollout": {
+          "psnr": 17.359,
+          "ssim": 0.4297,
+          "frame_plus6_psnr": 15.399
+        },
+        "inference_fps": {
+          "stream_bs1_fps": 1498.0,
+          "batched_bs16_fps": 8583.0
+        },
+        "blackout_4frame": {
+          "with_mem": {
+            "blackout_psnr": 16.148,
+            "blackout_ssim": 0.4707,
+            "recovery_imm_psnr": 20.687,
+            "recovery_imm_ssim": 0.5703,
+            "frames_12_23_post_bo_psnr": 19.436,
+            "frames_12_23_post_bo_ssim": 0.5508
+          },
+          "no_mem": {
+            "blackout_psnr": 16.148,
+            "blackout_ssim": 0.4707,
+            "recovery_imm_psnr": 20.687,
+            "recovery_imm_ssim": 0.5703,
+            "frames_12_23_post_bo_psnr": 19.436,
+            "frames_12_23_post_bo_ssim": 0.5508
+          }
+        },
+        "occlusion_50pct": {
+          "with_mem": {
+            "occluded_region_psnr": 13.34,
+            "full_frame_psnr": 15.404,
+            "full_frame_ssim": 0.4746
+          },
+          "no_mem": {
+            "occluded_region_psnr": 13.34,
+            "full_frame_psnr": 15.404,
+            "full_frame_ssim": 0.4746
+          }
+        },
+        "zero_backprop_online_adaptation": {
+          "clean_12_23_with_mem_psnr": 21.247,
+          "clean_12_23_no_mem_psnr": 21.247,
+          "clean_12_23_mem_gain_db": 0.0,
+          "clean_12_23_with_mem_ssim": 0.6055,
+          "clean_12_23_no_mem_ssim": 0.6055,
+          "clean_12_23_mem_gain_ssim": 0.0,
+          "blackout_with_mem_psnr": 16.148,
+          "blackout_no_mem_psnr": 16.148,
+          "blackout_mem_gain_db": 0.0,
+          "post_bo_12_23_with_mem_psnr": 19.436,
+          "post_bo_12_23_no_mem_psnr": 19.436,
+          "post_bo_12_23_mem_gain_db": 0.0,
+          "occ_region_with_mem_psnr": 13.34,
+          "occ_region_no_mem_psnr": 13.34,
+          "occ_region_mem_gain_db": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "omni-hwa"
+version = "2.1.0"
+description = "Unified Multimodal Holographic Wave Automaton — O(N) complex phase-wave alternative to Transformers"
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Fillip Isgro" }]
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.4.0",
+    "numpy>=1.26.0",
+]
+
+[project.optional-dependencies]
+benchmarks = [
+    "matplotlib>=3.8.0",
+    "Pillow>=10.0.0",
+    "av>=12.0.0",
+    "requests>=2.31.0",
+]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/filliptm/omni-hwa"
+Repository = "https://github.com/filliptm/omni-hwa"
+
+[tool.setuptools.packages.find]
+include = ["omni_hwa*"]

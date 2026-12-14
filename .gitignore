@@ -1,0 +1,37 @@
+# Datasets & downloaded media
+data/
+*.tar
+*.tar.gz
+*.zip
+*.avi
+*.mp4
+*.mkv
+
+# Checkpoints & binary arrays
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.npy
+*.npz
+results/*.npz
+results/v1/*.npz
+
+# Logs & caches
+*.log
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+.DS_Store
+
+# Duplicate subfolder asset staging (canonical copies live directly in assets/)
+assets/real/
+assets/v2/

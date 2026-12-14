@@ -1,0 +1,136 @@
+{
+  "device": "NVIDIA GB10",
+  "dtype": "torch.bfloat16",
+  "batch_size": 8,
+  "dim": 144,
+  "hwa_params": 443668,
+  "tf_12l_params": 2491776,
+  "seq_len_scaling": {
+    "128": {
+      "omni_hwa_phantom_bptt": {
+        "median_ms": 30.081,
+        "peak_vram_mb": 124.25
+      },
+      "omni_hwa_full_bptt": {
+        "median_ms": 56.741,
+        "peak_vram_mb": 221.71
+      },
+      "transformer_12l_sdpa": {
+        "median_ms": 13.667,
+        "peak_vram_mb": 145.57
+      }
+    },
+    "256": {
+      "omni_hwa_phantom_bptt": {
+        "median_ms": 30.145,
+        "peak_vram_mb": 182.92
+      },
+      "omni_hwa_full_bptt": {
+        "median_ms": 58.363,
+        "peak_vram_mb": 376.98
+      },
+      "transformer_12l_sdpa": {
+        "median_ms": 13.95,
+        "peak_vram_mb": 220.38
+      }
+    },
+    "512": {
+      "omni_hwa_phantom_bptt": {
+        "median_ms": 31.81,
+        "peak_vram_mb": 288.47
+      },
+      "omni_hwa_full_bptt": {
+        "median_ms": 59.294,
+        "peak_vram_mb": 673.75
+      },
+      "transformer_12l_sdpa": {
+        "median_ms": 14.393,
+        "peak_vram_mb": 377.75
+      }
+    },
+    "1024": {
+      "omni_hwa_phantom_bptt": {
+        "median_ms": 39.28,
+        "peak_vram_mb": 509.57
+      },
+      "omni_hwa_full_bptt": {
+        "median_ms": 72.673,
+        "peak_vram_mb": 1308.94
+      },
+      "transformer_12l_sdpa": {
+        "median_ms": 24.891,
+        "peak_vram_mb": 661.37
+      }
+    },
+    "2048": {
+      "omni_hwa_phantom_bptt": {
+        "median_ms": 73.674,
+        "peak_vram_mb": 886.71
+      },
+      "omni_hwa_full_bptt": {
+        "median_ms": 137.09,
+        "peak_vram_mb": 2416.17
+      },
+      "transformer_12l_sdpa": {
+        "median_ms": 57.735,
+        "peak_vram_mb": 1250.73
+      }
+    },
+    "4096": {
+      "omni_hwa_phantom_bptt": {
+        "median_ms": 167.73,
+        "peak_vram_mb": 1696.46
+      },
+      "omni_hwa_full_bptt": {
+        "median_ms": 308.189,
+        "peak_vram_mb": 4753.19
+      },
+      "transformer_12l_sdpa": {
+        "median_ms": 162.684,
+        "peak_vram_mb": 2430.2
+      }
+    }
+  },
+  "tick_depth_scaling": {
+    "8": {
+      "phantom_grad4": {
+        "median_ms": 33.647,
+        "peak_vram_mb": 525.81
+      },
+      "full_bptt": {
+        "median_ms": 48.485,
+        "peak_vram_mb": 924.36
+      }
+    },
+    "16": {
+      "phantom_grad4": {
+        "median_ms": 46.653,
+        "peak_vram_mb": 525.81
+      },
+      "full_bptt": {
+        "median_ms": 98.778,
+        "peak_vram_mb": 1726.03
+      }
+    },
+    "32": {
+      "phantom_grad4": {
+        "median_ms": 76.92,
+        "peak_vram_mb": 525.81
+      },
+      "full_bptt": {
+        "median_ms": 194.679,
+        "peak_vram_mb": 3329.37
+      }
+    },
+    "64": {
+      "phantom_grad4": {
+        "median_ms": 137.849,
+        "peak_vram_mb": 525.81
+      },
+      "full_bptt": {
+        "median_ms": 387.992,
+        "peak_vram_mb": 6536.04
+      }
+    }
+  }
+}

@@ -1,0 +1,543 @@
+{
+  "benchmark": "bench3_video_world",
+  "device": "NVIDIA GB10",
+  "steps": 1400,
+  "runs": {
+    "omni_hwa": {
+      "name": "omni_hwa",
+      "params": 478785,
+      "train_seconds": 177.0,
+      "peak_train_vram_mb": 1422.4,
+      "loss_history": [
+        {
+          "step": 1,
+          "loss": 0.30853
+        },
+        {
+          "step": 50,
+          "loss": 0.07006
+        },
+        {
+          "step": 100,
+          "loss": 0.0672
+        },
+        {
+          "step": 150,
+          "loss": 0.04174
+        },
+        {
+          "step": 200,
+          "loss": 0.05264
+        },
+        {
+          "step": 250,
+          "loss": 0.04812
+        },
+        {
+          "step": 300,
+          "loss": 0.04277
+        },
+        {
+          "step": 350,
+          "loss": 0.04052
+        },
+        {
+          "step": 400,
+          "loss": 0.04065
+        },
+        {
+          "step": 450,
+          "loss": 0.02689
+        },
+        {
+          "step": 500,
+          "loss": 0.06185
+        },
+        {
+          "step": 550,
+          "loss": 0.05034
+        },
+        {
+          "step": 600,
+          "loss": 0.05271
+        },
+        {
+          "step": 650,
+          "loss": 0.04775
+        },
+        {
+          "step": 700,
+          "loss": 0.05324
+        },
+        {
+          "step": 750,
+          "loss": 0.04896
+        },
+        {
+          "step": 800,
+          "loss": 0.04288
+        },
+        {
+          "step": 850,
+          "loss": 0.04706
+        },
+        {
+          "step": 900,
+          "loss": 0.04733
+        },
+        {
+          "step": 950,
+          "loss": 0.05381
+        },
+        {
+          "step": 1000,
+          "loss": 0.05291
+        },
+        {
+          "step": 1050,
+          "loss": 0.05203
+        },
+        {
+          "step": 1100,
+          "loss": 0.05063
+        },
+        {
+          "step": 1150,
+          "loss": 0.04295
+        },
+        {
+          "step": 1200,
+          "loss": 0.04222
+        },
+        {
+          "step": 1250,
+          "loss": 0.04876
+        },
+        {
+          "step": 1300,
+          "loss": 0.05534
+        },
+        {
+          "step": 1350,
+          "loss": 0.05138
+        },
+        {
+          "step": 1400,
+          "loss": 0.05199
+        }
+      ],
+      "eval": {
+        "clean_rollout_psnr": 15.37,
+        "clean_frame14_psnr": 13.53,
+        "damage_step_psnr": 15.0,
+        "post_heal_psnr": 14.26,
+        "heal_recovery_gain_db": -0.74,
+        "unseen_1shot_obj_psnr": 9.56,
+        "unseen_nomem_obj_psnr": 8.83,
+        "oneshot_memory_gain_db": 0.72
+      }
+    },
+    "transformer_dit": {
+      "name": "transformer_dit",
+      "params": 488624,
+      "train_seconds": 23.46,
+      "peak_train_vram_mb": 793.83,
+      "loss_history": [
+        {
+          "step": 1,
+          "loss": 0.3265
+        },
+        {
+          "step": 50,
+          "loss": 0.07851
+        },
+        {
+          "step": 100,
+          "loss": 0.082
+        },
+        {
+          "step": 150,
+          "loss": 0.05178
+        },
+        {
+          "step": 200,
+          "loss": 0.07202
+        },
+        {
+          "step": 250,
+          "loss": 0.0724
+        },
+        {
+          "step": 300,
+          "loss": 0.0592
+        },
+        {
+          "step": 350,
+          "loss": 0.05544
+        },
+        {
+          "step": 400,
+          "loss": 0.0511
+        },
+        {
+          "step": 450,
+          "loss": 0.03474
+        },
+        {
+          "step": 500,
+          "loss": 0.11234
+        },
+        {
+          "step": 550,
+          "loss": 0.08705
+        },
+        {
+          "step": 600,
+          "loss": 0.09006
+        },
+        {
+          "step": 650,
+          "loss": 0.08137
+        },
+        {
+          "step": 700,
+          "loss": 0.09036
+        },
+        {
+          "step": 750,
+          "loss": 0.08337
+        },
+        {
+          "step": 800,
+          "loss": 0.07902
+        },
+        {
+          "step": 850,
+          "loss": 0.07986
+        },
+        {
+          "step": 900,
+          "loss": 0.0846
+        },
+        {
+          "step": 950,
+          "loss": 0.08355
+        },
+        {
+          "step": 1000,
+          "loss": 0.08383
+        },
+        {
+          "step": 1050,
+          "loss": 0.08486
+        },
+        {
+          "step": 1100,
+          "loss": 0.07804
+        },
+        {
+          "step": 1150,
+          "loss": 0.07568
+        },
+        {
+          "step": 1200,
+          "loss": 0.07742
+        },
+        {
+          "step": 1250,
+          "loss": 0.08191
+        },
+        {
+          "step": 1300,
+          "loss": 0.08001
+        },
+        {
+          "step": 1350,
+          "loss": 0.0793
+        },
+        {
+          "step": 1400,
+          "loss": 0.08285
+        }
+      ],
+      "eval": {
+        "clean_rollout_psnr": 15.49,
+        "clean_frame14_psnr": 14.68,
+        "damage_step_psnr": 14.53,
+        "post_heal_psnr": 14.59,
+        "heal_recovery_gain_db": 0.06,
+        "unseen_1shot_obj_psnr": 9.23,
+        "unseen_nomem_obj_psnr": 8.44,
+        "oneshot_memory_gain_db": 0.79
+      }
+    },
+    "ablation_real_only": {
+      "name": "ablation_real_only",
+      "params": 478785,
+      "train_seconds": 121.24,
+      "peak_train_vram_mb": 1130.15,
+      "loss_history": [
+        {
+          "step": 1,
+          "loss": 0.32369
+        },
+        {
+          "step": 50,
+          "loss": 0.06962
+        },
+        {
+          "step": 100,
+          "loss": 0.072
+        },
+        {
+          "step": 150,
+          "loss": 0.04688
+        },
+        {
+          "step": 200,
+          "loss": 0.05256
+        },
+        {
+          "step": 250,
+          "loss": 0.04568
+        },
+        {
+          "step": 300,
+          "loss": 0.0453
+        },
+        {
+          "step": 350,
+          "loss": 0.03849
+        },
+        {
+          "step": 400,
+          "loss": 0.03846
+        },
+        {
+          "step": 450,
+          "loss": 0.02722
+        },
+        {
+          "step": 500,
+          "loss": 0.05218
+        },
+        {
+          "step": 550,
+          "loss": 0.049
+        },
+        {
+          "step": 600,
+          "loss": 0.0495
+        },
+        {
+          "step": 650,
+          "loss": 0.04757
+        },
+        {
+          "step": 700,
+          "loss": 0.05324
+        },
+        {
+          "step": 750,
+          "loss": 0.04786
+        },
+        {
+          "step": 800,
+          "loss": 0.04196
+        },
+        {
+          "step": 850,
+          "loss": 0.04571
+        },
+        {
+          "step": 900,
+          "loss": 0.0454
+        },
+        {
+          "step": 950,
+          "loss": 0.04942
+        },
+        {
+          "step": 1000,
+          "loss": 0.05248
+        },
+        {
+          "step": 1050,
+          "loss": 0.04954
+        },
+        {
+          "step": 1100,
+          "loss": 0.04999
+        },
+        {
+          "step": 1150,
+          "loss": 0.04304
+        },
+        {
+          "step": 1200,
+          "loss": 0.0408
+        },
+        {
+          "step": 1250,
+          "loss": 0.04592
+        },
+        {
+          "step": 1300,
+          "loss": 0.05214
+        },
+        {
+          "step": 1350,
+          "loss": 0.04883
+        },
+        {
+          "step": 1400,
+          "loss": 0.04923
+        }
+      ],
+      "eval": {
+        "clean_rollout_psnr": 15.52,
+        "clean_frame14_psnr": 13.58,
+        "damage_step_psnr": 15.21,
+        "post_heal_psnr": 14.32,
+        "heal_recovery_gain_db": -0.89,
+        "unseen_1shot_obj_psnr": 9.49,
+        "unseen_nomem_obj_psnr": 9.42,
+        "oneshot_memory_gain_db": 0.07
+      }
+    },
+    "ablation_no_hopfield": {
+      "name": "ablation_no_hopfield",
+      "params": 427657,
+      "train_seconds": 73.0,
+      "peak_train_vram_mb": 899.36,
+      "loss_history": [
+        {
+          "step": 1,
+          "loss": 0.32014
+        },
+        {
+          "step": 50,
+          "loss": 0.06557
+        },
+        {
+          "step": 100,
+          "loss": 0.07018
+        },
+        {
+          "step": 150,
+          "loss": 0.04302
+        },
+        {
+          "step": 200,
+          "loss": 0.04979
+        },
+        {
+          "step": 250,
+          "loss": 0.04446
+        },
+        {
+          "step": 300,
+          "loss": 0.04274
+        },
+        {
+          "step": 350,
+          "loss": 0.03965
+        },
+        {
+          "step": 400,
+          "loss": 0.03953
+        },
+        {
+          "step": 450,
+          "loss": 0.02678
+        },
+        {
+          "step": 500,
+          "loss": 0.05661
+        },
+        {
+          "step": 550,
+          "loss": 0.04915
+        },
+        {
+          "step": 600,
+          "loss": 0.04922
+        },
+        {
+          "step": 650,
+          "loss": 0.0471
+        },
+        {
+          "step": 700,
+          "loss": 0.05699
+        },
+        {
+          "step": 750,
+          "loss": 0.04902
+        },
+        {
+          "step": 800,
+          "loss": 0.04224
+        },
+        {
+          "step": 850,
+          "loss": 0.0467
+        },
+        {
+          "step": 900,
+          "loss": 0.04729
+        },
+        {
+          "step": 950,
+          "loss": 0.05015
+        },
+        {
+          "step": 1000,
+          "loss": 0.05212
+        },
+        {
+          "step": 1050,
+          "loss": 0.05145
+        },
+        {
+          "step": 1100,
+          "loss": 0.04839
+        },
+        {
+          "step": 1150,
+          "loss": 0.04213
+        },
+        {
+          "step": 1200,
+          "loss": 0.04105
+        },
+        {
+          "step": 1250,
+          "loss": 0.04592
+        },
+        {
+          "step": 1300,
+          "loss": 0.05482
+        },
+        {
+          "step": 1350,
+          "loss": 0.05068
+        },
+        {
+          "step": 1400,
+          "loss": 0.05141
+        }
+      ],
+      "eval": {
+        "clean_rollout_psnr": 15.16,
+        "clean_frame14_psnr": 13.17,
+        "damage_step_psnr": 14.49,
+        "post_heal_psnr": 13.93,
+        "heal_recovery_gain_db": -0.56,
+        "unseen_1shot_obj_psnr": 9.41,
+        "unseen_nomem_obj_psnr": 9.41,
+        "oneshot_memory_gain_db": 0.0
+      }
+    }
+  }
+}

@@ -1,0 +1,723 @@
+{
+  "benchmark": "bench4_crossmodal",
+  "device": "NVIDIA GB10",
+  "steps": 1800,
+  "runs": {
+    "omni_hwa": {
+      "name": "omni_hwa",
+      "params": 448283,
+      "train_seconds": 325.09,
+      "peak_train_vram_mb": 2528.8,
+      "loss_history": [
+        {
+          "step": 1,
+          "loss": 2.6601
+        },
+        {
+          "step": 50,
+          "loss": 2.1749
+        },
+        {
+          "step": 100,
+          "loss": 2.179
+        },
+        {
+          "step": 150,
+          "loss": 1.8165
+        },
+        {
+          "step": 200,
+          "loss": 1.7578
+        },
+        {
+          "step": 250,
+          "loss": 1.6469
+        },
+        {
+          "step": 300,
+          "loss": 1.6086
+        },
+        {
+          "step": 350,
+          "loss": 1.4791
+        },
+        {
+          "step": 400,
+          "loss": 1.5534
+        },
+        {
+          "step": 450,
+          "loss": 1.2899
+        },
+        {
+          "step": 500,
+          "loss": 2.331
+        },
+        {
+          "step": 550,
+          "loss": 2.0711
+        },
+        {
+          "step": 600,
+          "loss": 1.6318
+        },
+        {
+          "step": 650,
+          "loss": 1.459
+        },
+        {
+          "step": 700,
+          "loss": 1.2668
+        },
+        {
+          "step": 750,
+          "loss": 1.2236
+        },
+        {
+          "step": 800,
+          "loss": 1.1627
+        },
+        {
+          "step": 850,
+          "loss": 1.1311
+        },
+        {
+          "step": 900,
+          "loss": 1.1556
+        },
+        {
+          "step": 950,
+          "loss": 1.1724
+        },
+        {
+          "step": 1000,
+          "loss": 1.1155
+        },
+        {
+          "step": 1050,
+          "loss": 1.1018
+        },
+        {
+          "step": 1100,
+          "loss": 1.094
+        },
+        {
+          "step": 1150,
+          "loss": 1.0773
+        },
+        {
+          "step": 1200,
+          "loss": 1.0977
+        },
+        {
+          "step": 1250,
+          "loss": 1.0751
+        },
+        {
+          "step": 1300,
+          "loss": 1.1295
+        },
+        {
+          "step": 1350,
+          "loss": 1.1025
+        },
+        {
+          "step": 1400,
+          "loss": 1.1255
+        },
+        {
+          "step": 1450,
+          "loss": 1.1108
+        },
+        {
+          "step": 1500,
+          "loss": 1.1179
+        },
+        {
+          "step": 1550,
+          "loss": 1.0875
+        },
+        {
+          "step": 1600,
+          "loss": 1.1181
+        },
+        {
+          "step": 1650,
+          "loss": 1.0729
+        },
+        {
+          "step": 1700,
+          "loss": 1.0292
+        },
+        {
+          "step": 1750,
+          "loss": 1.1058
+        },
+        {
+          "step": 1800,
+          "loss": 1.0583
+        }
+      ],
+      "eval": {
+        "id_16x16": {
+          "seg_iou": 99.99,
+          "qa_acc": 35.16,
+          "phase_coh_target": -0.0693,
+          "phase_coh_distractor": 0.0319,
+          "phase_binding_gap": -0.1012,
+          "avg_ticks": 14.0
+        },
+        "ood_comp_16x16": {
+          "seg_iou": 99.98,
+          "qa_acc": 36.52,
+          "phase_coh_target": -0.0352,
+          "phase_coh_distractor": 0.0393,
+          "phase_binding_gap": -0.0745,
+          "avg_ticks": 14.0
+        },
+        "ood_canvas_24x24": {
+          "seg_iou": 51.22,
+          "qa_acc": 23.44,
+          "phase_coh_target": 0.3902,
+          "phase_coh_distractor": 0.4257,
+          "phase_binding_gap": -0.0355,
+          "avg_ticks": 14.0
+        }
+      }
+    },
+    "transformer_xmodal": {
+      "name": "transformer_xmodal",
+      "params": 492935,
+      "train_seconds": 42.57,
+      "peak_train_vram_mb": 574.66,
+      "loss_history": [
+        {
+          "step": 1,
+          "loss": 2.8061
+        },
+        {
+          "step": 50,
+          "loss": 2.0914
+        },
+        {
+          "step": 100,
+          "loss": 1.3441
+        },
+        {
+          "step": 150,
+          "loss": 1.1948
+        },
+        {
+          "step": 200,
+          "loss": 1.1413
+        },
+        {
+          "step": 250,
+          "loss": 1.1212
+        },
+        {
+          "step": 300,
+          "loss": 1.2829
+        },
+        {
+          "step": 350,
+          "loss": 1.08
+        },
+        {
+          "step": 400,
+          "loss": 1.2158
+        },
+        {
+          "step": 450,
+          "loss": 1.1663
+        },
+        {
+          "step": 500,
+          "loss": 1.1151
+        },
+        {
+          "step": 550,
+          "loss": 1.1174
+        },
+        {
+          "step": 600,
+          "loss": 1.1062
+        },
+        {
+          "step": 650,
+          "loss": 1.1752
+        },
+        {
+          "step": 700,
+          "loss": 1.1108
+        },
+        {
+          "step": 750,
+          "loss": 1.0997
+        },
+        {
+          "step": 800,
+          "loss": 1.1283
+        },
+        {
+          "step": 850,
+          "loss": 1.1173
+        },
+        {
+          "step": 900,
+          "loss": 1.0882
+        },
+        {
+          "step": 950,
+          "loss": 1.1135
+        },
+        {
+          "step": 1000,
+          "loss": 1.0881
+        },
+        {
+          "step": 1050,
+          "loss": 1.1045
+        },
+        {
+          "step": 1100,
+          "loss": 1.0626
+        },
+        {
+          "step": 1150,
+          "loss": 1.0695
+        },
+        {
+          "step": 1200,
+          "loss": 1.0756
+        },
+        {
+          "step": 1250,
+          "loss": 1.0073
+        },
+        {
+          "step": 1300,
+          "loss": 1.1002
+        },
+        {
+          "step": 1350,
+          "loss": 1.0748
+        },
+        {
+          "step": 1400,
+          "loss": 1.0905
+        },
+        {
+          "step": 1450,
+          "loss": 1.099
+        },
+        {
+          "step": 1500,
+          "loss": 1.0793
+        },
+        {
+          "step": 1550,
+          "loss": 1.0713
+        },
+        {
+          "step": 1600,
+          "loss": 1.0782
+        },
+        {
+          "step": 1650,
+          "loss": 1.0277
+        },
+        {
+          "step": 1700,
+          "loss": 1.0364
+        },
+        {
+          "step": 1750,
+          "loss": 1.1078
+        },
+        {
+          "step": 1800,
+          "loss": 1.0777
+        }
+      ],
+      "eval": {
+        "id_16x16": {
+          "seg_iou": 100.0,
+          "qa_acc": 35.35
+        },
+        "ood_comp_16x16": {
+          "seg_iou": 99.68,
+          "qa_acc": 38.87
+        },
+        "ood_canvas_24x24": {
+          "seg_iou": 100.0,
+          "qa_acc": 34.77
+        }
+      }
+    },
+    "ablation_real_only": {
+      "name": "ablation_real_only",
+      "params": 448283,
+      "train_seconds": 215.99,
+      "peak_train_vram_mb": 2005.57,
+      "loss_history": [
+        {
+          "step": 1,
+          "loss": 2.751
+        },
+        {
+          "step": 50,
+          "loss": 2.1577
+        },
+        {
+          "step": 100,
+          "loss": 2.0408
+        },
+        {
+          "step": 150,
+          "loss": 1.9173
+        },
+        {
+          "step": 200,
+          "loss": 1.8927
+        },
+        {
+          "step": 250,
+          "loss": 1.8706
+        },
+        {
+          "step": 300,
+          "loss": 1.6587
+        },
+        {
+          "step": 350,
+          "loss": 1.632
+        },
+        {
+          "step": 400,
+          "loss": 1.6213
+        },
+        {
+          "step": 450,
+          "loss": 1.694
+        },
+        {
+          "step": 500,
+          "loss": 1.52
+        },
+        {
+          "step": 550,
+          "loss": 1.8371
+        },
+        {
+          "step": 600,
+          "loss": 1.5227
+        },
+        {
+          "step": 650,
+          "loss": 1.8165
+        },
+        {
+          "step": 700,
+          "loss": 1.6125
+        },
+        {
+          "step": 750,
+          "loss": 1.425
+        },
+        {
+          "step": 800,
+          "loss": 1.2636
+        },
+        {
+          "step": 850,
+          "loss": 1.1954
+        },
+        {
+          "step": 900,
+          "loss": 1.1485
+        },
+        {
+          "step": 950,
+          "loss": 1.1705
+        },
+        {
+          "step": 1000,
+          "loss": 1.0943
+        },
+        {
+          "step": 1050,
+          "loss": 1.1151
+        },
+        {
+          "step": 1100,
+          "loss": 1.1433
+        },
+        {
+          "step": 1150,
+          "loss": 1.1162
+        },
+        {
+          "step": 1200,
+          "loss": 1.0957
+        },
+        {
+          "step": 1250,
+          "loss": 1.0751
+        },
+        {
+          "step": 1300,
+          "loss": 1.1535
+        },
+        {
+          "step": 1350,
+          "loss": 1.0922
+        },
+        {
+          "step": 1400,
+          "loss": 1.1312
+        },
+        {
+          "step": 1450,
+          "loss": 1.119
+        },
+        {
+          "step": 1500,
+          "loss": 1.1074
+        },
+        {
+          "step": 1550,
+          "loss": 1.1281
+        },
+        {
+          "step": 1600,
+          "loss": 1.1234
+        },
+        {
+          "step": 1650,
+          "loss": 1.0756
+        },
+        {
+          "step": 1700,
+          "loss": 1.0577
+        },
+        {
+          "step": 1750,
+          "loss": 1.1086
+        },
+        {
+          "step": 1800,
+          "loss": 1.0961
+        }
+      ],
+      "eval": {
+        "id_16x16": {
+          "seg_iou": 100.0,
+          "qa_acc": 32.42,
+          "phase_coh_target": 0.0477,
+          "phase_coh_distractor": 0.2248,
+          "phase_binding_gap": -0.1771,
+          "avg_ticks": 14.0
+        },
+        "ood_comp_16x16": {
+          "seg_iou": 99.99,
+          "qa_acc": 33.2,
+          "phase_coh_target": 0.0508,
+          "phase_coh_distractor": 0.2353,
+          "phase_binding_gap": -0.1844,
+          "avg_ticks": 14.0
+        },
+        "ood_canvas_24x24": {
+          "seg_iou": 38.63,
+          "qa_acc": 29.69,
+          "phase_coh_target": 0.114,
+          "phase_coh_distractor": 0.1907,
+          "phase_binding_gap": -0.0767,
+          "avg_ticks": 14.0
+        }
+      }
+    },
+    "ablation_no_hopfield": {
+      "name": "ablation_no_hopfield",
+      "params": 403712,
+      "train_seconds": 206.15,
+      "peak_train_vram_mb": 1895.12,
+      "loss_history": [
+        {
+          "step": 1,
+          "loss": 2.893
+        },
+        {
+          "step": 50,
+          "loss": 2.1768
+        },
+        {
+          "step": 100,
+          "loss": 2.0936
+        },
+        {
+          "step": 150,
+          "loss": 2.0124
+        },
+        {
+          "step": 200,
+          "loss": 2.0009
+        },
+        {
+          "step": 250,
+          "loss": 1.9874
+        },
+        {
+          "step": 300,
+          "loss": 1.9359
+        },
+        {
+          "step": 350,
+          "loss": 1.9801
+        },
+        {
+          "step": 400,
+          "loss": 2.0209
+        },
+        {
+          "step": 450,
+          "loss": 2.0104
+        },
+        {
+          "step": 500,
+          "loss": 1.9883
+        },
+        {
+          "step": 550,
+          "loss": 2.0041
+        },
+        {
+          "step": 600,
+          "loss": 1.9874
+        },
+        {
+          "step": 650,
+          "loss": 2.0253
+        },
+        {
+          "step": 700,
+          "loss": 1.9884
+        },
+        {
+          "step": 750,
+          "loss": 1.9991
+        },
+        {
+          "step": 800,
+          "loss": 1.9764
+        },
+        {
+          "step": 850,
+          "loss": 2.0012
+        },
+        {
+          "step": 900,
+          "loss": 1.9813
+        },
+        {
+          "step": 950,
+          "loss": 2.0038
+        },
+        {
+          "step": 1000,
+          "loss": 2.0018
+        },
+        {
+          "step": 1050,
+          "loss": 2.0087
+        },
+        {
+          "step": 1100,
+          "loss": 1.9556
+        },
+        {
+          "step": 1150,
+          "loss": 1.956
+        },
+        {
+          "step": 1200,
+          "loss": 2.0056
+        },
+        {
+          "step": 1250,
+          "loss": 1.9746
+        },
+        {
+          "step": 1300,
+          "loss": 1.9531
+        },
+        {
+          "step": 1350,
+          "loss": 2.0154
+        },
+        {
+          "step": 1400,
+          "loss": 1.9908
+        },
+        {
+          "step": 1450,
+          "loss": 1.988
+        },
+        {
+          "step": 1500,
+          "loss": 1.9397
+        },
+        {
+          "step": 1550,
+          "loss": 1.9713
+        },
+        {
+          "step": 1600,
+          "loss": 1.9799
+        },
+        {
+          "step": 1650,
+          "loss": 1.9799
+        },
+        {
+          "step": 1700,
+          "loss": 1.9827
+        },
+        {
+          "step": 1750,
+          "loss": 1.9636
+        },
+        {
+          "step": 1800,
+          "loss": 1.9486
+        }
+      ],
+      "eval": {
+        "id_16x16": {
+          "seg_iou": 25.21,
+          "qa_acc": 22.66,
+          "phase_coh_target": 0.0141,
+          "phase_coh_distractor": 0.0151,
+          "phase_binding_gap": -0.001,
+          "avg_ticks": 14.0
+        },
+        "ood_comp_16x16": {
+          "seg_iou": 25.29,
+          "qa_acc": 18.55,
+          "phase_coh_target": 0.0422,
+          "phase_coh_distractor": 0.0328,
+          "phase_binding_gap": 0.0094,
+          "avg_ticks": 14.0
+        },
+        "ood_canvas_24x24": {
+          "seg_iou": 24.5,
+          "qa_acc": 21.48,
+          "phase_coh_target": 0.0187,
+          "phase_coh_distractor": 0.0188,
+          "phase_binding_gap": -0.0001,
+          "avg_ticks": 12.0
+        }
+      }
+    }
+  }
+}

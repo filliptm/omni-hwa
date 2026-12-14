@@ -1,0 +1,879 @@
+{
+  "benchmark": "bench2_2d_maze",
+  "device": "NVIDIA GB10",
+  "steps": 1600,
+  "train_grid": "12x12",
+  "runs": {
+    "omni_hwa": {
+      "name": "omni_hwa",
+      "params": 451522,
+      "train_seconds": 259.05,
+      "peak_train_vram_mb": 2189.06,
+      "loss_history": [
+        {
+          "step": 1,
+          "loss": 1.4926
+        },
+        {
+          "step": 50,
+          "loss": 0.7193
+        },
+        {
+          "step": 100,
+          "loss": 0.4386
+        },
+        {
+          "step": 150,
+          "loss": 1.0281
+        },
+        {
+          "step": 200,
+          "loss": 0.7005
+        },
+        {
+          "step": 250,
+          "loss": 0.3138
+        },
+        {
+          "step": 300,
+          "loss": 0.5762
+        },
+        {
+          "step": 350,
+          "loss": 0.4891
+        },
+        {
+          "step": 400,
+          "loss": 0.3782
+        },
+        {
+          "step": 450,
+          "loss": 0.3074
+        },
+        {
+          "step": 500,
+          "loss": 0.4437
+        },
+        {
+          "step": 550,
+          "loss": 0.1746
+        },
+        {
+          "step": 600,
+          "loss": 0.18
+        },
+        {
+          "step": 650,
+          "loss": 0.1008
+        },
+        {
+          "step": 700,
+          "loss": 0.2279
+        },
+        {
+          "step": 750,
+          "loss": 0.2245
+        },
+        {
+          "step": 800,
+          "loss": 0.1439
+        },
+        {
+          "step": 850,
+          "loss": 0.0324
+        },
+        {
+          "step": 900,
+          "loss": 0.0454
+        },
+        {
+          "step": 950,
+          "loss": 0.0814
+        },
+        {
+          "step": 1000,
+          "loss": 0.0393
+        },
+        {
+          "step": 1050,
+          "loss": 0.072
+        },
+        {
+          "step": 1100,
+          "loss": 0.0519
+        },
+        {
+          "step": 1150,
+          "loss": 0.0096
+        },
+        {
+          "step": 1200,
+          "loss": 0.0236
+        },
+        {
+          "step": 1250,
+          "loss": 0.0501
+        },
+        {
+          "step": 1300,
+          "loss": 0.1137
+        },
+        {
+          "step": 1350,
+          "loss": 0.0227
+        },
+        {
+          "step": 1400,
+          "loss": 0.0805
+        },
+        {
+          "step": 1450,
+          "loss": 0.1217
+        },
+        {
+          "step": 1500,
+          "loss": 0.0085
+        },
+        {
+          "step": 1550,
+          "loss": 0.0977
+        },
+        {
+          "step": 1600,
+          "loss": 0.0967
+        }
+      ],
+      "eval": {
+        "12x12_T20": {
+          "path_f1": 97.87,
+          "path_iou": 96.2,
+          "exact_solve": 57.42,
+          "avg_ticks": 20.0,
+          "ms_per_maze": 1.438
+        },
+        "20x20_T20": {
+          "path_f1": 84.13,
+          "path_iou": 74.43,
+          "exact_solve": 4.3,
+          "avg_ticks": 20.0,
+          "ms_per_maze": 5.012
+        },
+        "20x20_T44": {
+          "path_f1": 91.54,
+          "path_iou": 87.64,
+          "exact_solve": 40.23,
+          "avg_ticks": 44.0,
+          "ms_per_maze": 11.033
+        },
+        "32x32_T20": {
+          "path_f1": 70.09,
+          "path_iou": 55.35,
+          "exact_solve": 0.0,
+          "avg_ticks": 20.0,
+          "ms_per_maze": 15.505
+        },
+        "32x32_T72": {
+          "path_f1": 64.54,
+          "path_iou": 53.37,
+          "exact_solve": 9.38,
+          "avg_ticks": 72.0,
+          "ms_per_maze": 55.822
+        }
+      }
+    },
+    "vit_2d": {
+      "name": "vit_2d",
+      "params": 474625,
+      "train_seconds": 18.57,
+      "peak_train_vram_mb": 345.08,
+      "loss_history": [
+        {
+          "step": 1,
+          "loss": 1.3717
+        },
+        {
+          "step": 50,
+          "loss": 0.7408
+        },
+        {
+          "step": 100,
+          "loss": 0.6977
+        },
+        {
+          "step": 150,
+          "loss": 0.6946
+        },
+        {
+          "step": 200,
+          "loss": 0.6954
+        },
+        {
+          "step": 250,
+          "loss": 0.674
+        },
+        {
+          "step": 300,
+          "loss": 0.6764
+        },
+        {
+          "step": 350,
+          "loss": 0.7054
+        },
+        {
+          "step": 400,
+          "loss": 0.6856
+        },
+        {
+          "step": 450,
+          "loss": 0.6848
+        },
+        {
+          "step": 500,
+          "loss": 0.6698
+        },
+        {
+          "step": 550,
+          "loss": 0.669
+        },
+        {
+          "step": 600,
+          "loss": 0.6855
+        },
+        {
+          "step": 650,
+          "loss": 0.6776
+        },
+        {
+          "step": 700,
+          "loss": 0.6704
+        },
+        {
+          "step": 750,
+          "loss": 0.7164
+        },
+        {
+          "step": 800,
+          "loss": 0.6925
+        },
+        {
+          "step": 850,
+          "loss": 0.6797
+        },
+        {
+          "step": 900,
+          "loss": 0.6822
+        },
+        {
+          "step": 950,
+          "loss": 0.6614
+        },
+        {
+          "step": 1000,
+          "loss": 0.6668
+        },
+        {
+          "step": 1050,
+          "loss": 0.6539
+        },
+        {
+          "step": 1100,
+          "loss": 0.6814
+        },
+        {
+          "step": 1150,
+          "loss": 0.6815
+        },
+        {
+          "step": 1200,
+          "loss": 0.6443
+        },
+        {
+          "step": 1250,
+          "loss": 0.6308
+        },
+        {
+          "step": 1300,
+          "loss": 0.6542
+        },
+        {
+          "step": 1350,
+          "loss": 0.6464
+        },
+        {
+          "step": 1400,
+          "loss": 0.6674
+        },
+        {
+          "step": 1450,
+          "loss": 0.6615
+        },
+        {
+          "step": 1500,
+          "loss": 0.6612
+        },
+        {
+          "step": 1550,
+          "loss": 0.6682
+        },
+        {
+          "step": 1600,
+          "loss": 0.6392
+        }
+      ],
+      "eval": {
+        "12x12": {
+          "path_f1": 67.77,
+          "path_iou": 52.41,
+          "exact_solve": 0.0,
+          "avg_ticks": 0.0,
+          "ms_per_maze": 0.04
+        },
+        "20x20": {
+          "path_f1": 60.16,
+          "path_iou": 43.98,
+          "exact_solve": 0.0,
+          "avg_ticks": 0.0,
+          "ms_per_maze": 0.152
+        },
+        "32x32": {
+          "path_f1": 53.07,
+          "path_iou": 36.92,
+          "exact_solve": 0.0,
+          "avg_ticks": 0.0,
+          "ms_per_maze": 0.549
+        }
+      }
+    },
+    "ablation_real_only": {
+      "name": "ablation_real_only",
+      "params": 451522,
+      "train_seconds": 187.75,
+      "peak_train_vram_mb": 1726.8,
+      "loss_history": [
+        {
+          "step": 1,
+          "loss": 1.3311
+        },
+        {
+          "step": 50,
+          "loss": 0.6949
+        },
+        {
+          "step": 100,
+          "loss": 0.6693
+        },
+        {
+          "step": 150,
+          "loss": 0.5901
+        },
+        {
+          "step": 200,
+          "loss": 0.5982
+        },
+        {
+          "step": 250,
+          "loss": 0.4934
+        },
+        {
+          "step": 300,
+          "loss": 0.383
+        },
+        {
+          "step": 350,
+          "loss": 0.3374
+        },
+        {
+          "step": 400,
+          "loss": 0.2883
+        },
+        {
+          "step": 450,
+          "loss": 0.2975
+        },
+        {
+          "step": 500,
+          "loss": 0.4449
+        },
+        {
+          "step": 550,
+          "loss": 0.0452
+        },
+        {
+          "step": 600,
+          "loss": 0.1112
+        },
+        {
+          "step": 650,
+          "loss": 0.0862
+        },
+        {
+          "step": 700,
+          "loss": 0.156
+        },
+        {
+          "step": 750,
+          "loss": 0.2305
+        },
+        {
+          "step": 800,
+          "loss": 0.1043
+        },
+        {
+          "step": 850,
+          "loss": 0.1519
+        },
+        {
+          "step": 900,
+          "loss": 0.031
+        },
+        {
+          "step": 950,
+          "loss": 0.0776
+        },
+        {
+          "step": 1000,
+          "loss": 0.0311
+        },
+        {
+          "step": 1050,
+          "loss": 0.0684
+        },
+        {
+          "step": 1100,
+          "loss": 0.0957
+        },
+        {
+          "step": 1150,
+          "loss": 0.0184
+        },
+        {
+          "step": 1200,
+          "loss": 0.0233
+        },
+        {
+          "step": 1250,
+          "loss": 0.0027
+        },
+        {
+          "step": 1300,
+          "loss": 0.0796
+        },
+        {
+          "step": 1350,
+          "loss": 0.0184
+        },
+        {
+          "step": 1400,
+          "loss": 0.0459
+        },
+        {
+          "step": 1450,
+          "loss": 0.0839
+        },
+        {
+          "step": 1500,
+          "loss": 0.0016
+        },
+        {
+          "step": 1550,
+          "loss": 0.0799
+        },
+        {
+          "step": 1600,
+          "loss": 0.0034
+        }
+      ],
+      "eval": {
+        "12x12_T20": {
+          "path_f1": 99.7,
+          "path_iou": 99.52,
+          "exact_solve": 98.05,
+          "avg_ticks": 20.0,
+          "ms_per_maze": 1.026
+        },
+        "20x20_T20": {
+          "path_f1": 75.79,
+          "path_iou": 64.63,
+          "exact_solve": 8.2,
+          "avg_ticks": 20.0,
+          "ms_per_maze": 3.272
+        },
+        "20x20_T44": {
+          "path_f1": 79.05,
+          "path_iou": 70.62,
+          "exact_solve": 33.59,
+          "avg_ticks": 44.0,
+          "ms_per_maze": 7.256
+        },
+        "32x32_T20": {
+          "path_f1": 59.02,
+          "path_iou": 44.02,
+          "exact_solve": 0.0,
+          "avg_ticks": 20.0,
+          "ms_per_maze": 10.246
+        },
+        "32x32_T72": {
+          "path_f1": 46.95,
+          "path_iou": 33.72,
+          "exact_solve": 0.78,
+          "avg_ticks": 72.0,
+          "ms_per_maze": 36.393
+        }
+      }
+    },
+    "ablation_no_hopfield": {
+      "name": "ablation_no_hopfield",
+      "params": 400394,
+      "train_seconds": 158.27,
+      "peak_train_vram_mb": 1434.01,
+      "loss_history": [
+        {
+          "step": 1,
+          "loss": 1.2685
+        },
+        {
+          "step": 50,
+          "loss": 0.7124
+        },
+        {
+          "step": 100,
+          "loss": 0.4738
+        },
+        {
+          "step": 150,
+          "loss": 0.5191
+        },
+        {
+          "step": 200,
+          "loss": 0.4719
+        },
+        {
+          "step": 250,
+          "loss": 0.67
+        },
+        {
+          "step": 300,
+          "loss": 0.4316
+        },
+        {
+          "step": 350,
+          "loss": 0.4184
+        },
+        {
+          "step": 400,
+          "loss": 0.2013
+        },
+        {
+          "step": 450,
+          "loss": 0.2175
+        },
+        {
+          "step": 500,
+          "loss": 0.3108
+        },
+        {
+          "step": 550,
+          "loss": 0.0664
+        },
+        {
+          "step": 600,
+          "loss": 0.1155
+        },
+        {
+          "step": 650,
+          "loss": 0.0376
+        },
+        {
+          "step": 700,
+          "loss": 0.2172
+        },
+        {
+          "step": 750,
+          "loss": 0.3635
+        },
+        {
+          "step": 800,
+          "loss": 0.0885
+        },
+        {
+          "step": 850,
+          "loss": 0.4246
+        },
+        {
+          "step": 900,
+          "loss": 0.3775
+        },
+        {
+          "step": 950,
+          "loss": 0.2109
+        },
+        {
+          "step": 1000,
+          "loss": 0.1779
+        },
+        {
+          "step": 1050,
+          "loss": 0.3273
+        },
+        {
+          "step": 1100,
+          "loss": 0.2225
+        },
+        {
+          "step": 1150,
+          "loss": 0.1709
+        },
+        {
+          "step": 1200,
+          "loss": 0.0967
+        },
+        {
+          "step": 1250,
+          "loss": 0.0407
+        },
+        {
+          "step": 1300,
+          "loss": 0.1213
+        },
+        {
+          "step": 1350,
+          "loss": 0.0626
+        },
+        {
+          "step": 1400,
+          "loss": 0.094
+        },
+        {
+          "step": 1450,
+          "loss": 0.177
+        },
+        {
+          "step": 1500,
+          "loss": 0.0251
+        },
+        {
+          "step": 1550,
+          "loss": 0.1608
+        },
+        {
+          "step": 1600,
+          "loss": 0.0407
+        }
+      ],
+      "eval": {
+        "12x12_T20": {
+          "path_f1": 98.53,
+          "path_iou": 97.49,
+          "exact_solve": 85.94,
+          "avg_ticks": 20.0,
+          "ms_per_maze": 0.803
+        },
+        "20x20_T20": {
+          "path_f1": 84.88,
+          "path_iou": 75.52,
+          "exact_solve": 11.33,
+          "avg_ticks": 20.0,
+          "ms_per_maze": 2.879
+        },
+        "20x20_T44": {
+          "path_f1": 94.9,
+          "path_iou": 91.58,
+          "exact_solve": 66.02,
+          "avg_ticks": 44.0,
+          "ms_per_maze": 6.379
+        },
+        "32x32_T20": {
+          "path_f1": 72.29,
+          "path_iou": 58.17,
+          "exact_solve": 0.78,
+          "avg_ticks": 20.0,
+          "ms_per_maze": 8.919
+        },
+        "32x32_T72": {
+          "path_f1": 84.64,
+          "path_iou": 75.51,
+          "exact_solve": 13.28,
+          "avg_ticks": 72.0,
+          "ms_per_maze": 32.192
+        }
+      }
+    },
+    "ablation_fixed_ticks": {
+      "name": "ablation_fixed_ticks",
+      "params": 451522,
+      "train_seconds": 253.71,
+      "peak_train_vram_mb": 1812.78,
+      "loss_history": [
+        {
+          "step": 1,
+          "loss": 1.1775
+        },
+        {
+          "step": 50,
+          "loss": 0.6259
+        },
+        {
+          "step": 100,
+          "loss": 0.4324
+        },
+        {
+          "step": 150,
+          "loss": 0.4745
+        },
+        {
+          "step": 200,
+          "loss": 0.3055
+        },
+        {
+          "step": 250,
+          "loss": 0.6498
+        },
+        {
+          "step": 300,
+          "loss": 0.5919
+        },
+        {
+          "step": 350,
+          "loss": 0.5716
+        },
+        {
+          "step": 400,
+          "loss": 0.3702
+        },
+        {
+          "step": 450,
+          "loss": 0.344
+        },
+        {
+          "step": 500,
+          "loss": 0.3265
+        },
+        {
+          "step": 550,
+          "loss": 0.231
+        },
+        {
+          "step": 600,
+          "loss": 0.1963
+        },
+        {
+          "step": 650,
+          "loss": 0.1572
+        },
+        {
+          "step": 700,
+          "loss": 0.3544
+        },
+        {
+          "step": 750,
+          "loss": 0.3593
+        },
+        {
+          "step": 800,
+          "loss": 0.1762
+        },
+        {
+          "step": 850,
+          "loss": 0.0994
+        },
+        {
+          "step": 900,
+          "loss": 0.0744
+        },
+        {
+          "step": 950,
+          "loss": 0.1461
+        },
+        {
+          "step": 1000,
+          "loss": 0.0691
+        },
+        {
+          "step": 1050,
+          "loss": 0.1159
+        },
+        {
+          "step": 1100,
+          "loss": 0.406
+        },
+        {
+          "step": 1150,
+          "loss": 0.028
+        },
+        {
+          "step": 1200,
+          "loss": 0.042
+        },
+        {
+          "step": 1250,
+          "loss": 0.034
+        },
+        {
+          "step": 1300,
+          "loss": 0.1794
+        },
+        {
+          "step": 1350,
+          "loss": 0.0922
+        },
+        {
+          "step": 1400,
+          "loss": 0.3327
+        },
+        {
+          "step": 1450,
+          "loss": 0.3819
+        },
+        {
+          "step": 1500,
+          "loss": 0.0812
+        },
+        {
+          "step": 1550,
+          "loss": 0.2165
+        },
+        {
+          "step": 1600,
+          "loss": 0.0303
+        }
+      ],
+      "eval": {
+        "12x12_T20": {
+          "path_f1": 97.63,
+          "path_iou": 96.03,
+          "exact_solve": 75.78,
+          "avg_ticks": 20.0,
+          "ms_per_maze": 1.411
+        },
+        "20x20_T20": {
+          "path_f1": 80.52,
+          "path_iou": 69.25,
+          "exact_solve": 1.17,
+          "avg_ticks": 20.0,
+          "ms_per_maze": 4.994
+        },
+        "20x20_T44": {
+          "path_f1": 83.44,
+          "path_iou": 75.24,
+          "exact_solve": 40.62,
+          "avg_ticks": 44.0,
+          "ms_per_maze": 11.062
+        },
+        "32x32_T20": {
+          "path_f1": 68.16,
+          "path_iou": 53.27,
+          "exact_solve": 0.0,
+          "avg_ticks": 20.0,
+          "ms_per_maze": 15.303
+        },
+        "32x32_T72": {
+          "path_f1": 62.68,
+          "path_iou": 47.88,
+          "exact_solve": 6.25,
+          "avg_ticks": 72.0,
+          "ms_per_maze": 55.719
+        }
+      }
+    }
+  }
+}
