@@ -213,6 +213,12 @@ omni-hwa/
 
 ---
 
+## Roadmap & Project Status
+
+> **Status (Dec 2026):** Paused after completing our 4-GPU multimodal Gates 1–3 architecture validation (**Hybrid 3:1 Omni-HWA** beat Dense DiT on unseen 512p video while running 1.32× faster at 1080p). See [`docs/CONTINUAL_OMNI_ROADMAP.md`](docs/CONTINUAL_OMNI_ROADMAP.md) for the full **Brain + Eyes + Voice + Imagination** continual-learning blueprint and benchmark summary.
+
+---
+
 ## License
 
 Released under the [MIT License](LICENSE) — Copyright © 2026 Fillip Isgro.
